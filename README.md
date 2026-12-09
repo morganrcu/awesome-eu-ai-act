@@ -82,7 +82,6 @@ The [EU AI Act](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R
 
 - **[Evidently AI](https://github.com/evidentlyai/evidently)** — Data drift, model performance, and data quality monitoring. 40-lesson free course.
 - **[Fiddler AI](https://fiddler.ai)** — ML monitoring, explainability, and fairness monitoring.
-- **[WhyLabs](https://whylabs.ai)** — Data and ML monitoring platform.
 - **[Arize AI](https://arize.com)** — ML observability platform with LLM tracing.
 
 ## Testing & Red-Teaming
