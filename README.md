@@ -84,6 +84,7 @@ The [EU AI Act](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R
 - **[Fiddler AI](https://fiddler.ai)** — ML monitoring, explainability, and fairness monitoring.
 - **[WhyLabs](https://whylabs.ai)** — Data and ML monitoring platform.
 - **[Arize AI](https://arize.com)** — ML observability platform with LLM tracing.
+- **[NeoMundi](https://neomundi-io.github.io/neomundi-evidence-gateway/)** — Records AI system behavior during operation for post-market monitoring under Art. 72. Exported evidence packs can be verified offline.
 
 ## Testing & Red-Teaming
 
