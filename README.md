@@ -33,6 +33,8 @@ The [EU AI Act](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R
 
 ## Developer Tools & SDKs
 
+- **[SuiteMark](https://suitemark.dev)** - Open-source Rust CLI, GitHub Action, and stdio MCP server (cargo install c2pa-project-cli) for non-mutating Git commit provenance (efs/notes/c2pa) and EU AI Act Art. 50 & 53(1)(c) compliance verification. ([Spec & Playground](https://suitemark.org))
+
 *Tools that integrate into ML pipelines and generate compliance evidence.*
 
 - **[Venturalitica SDK](https://github.com/Venturalitica/venturalitica-sdk)** — Open-source Python SDK for EU AI Act and ISO 42001 compliance evidence. Generates OSCAL policies, CycloneDX ML BOM, bias audits, and Annex IV documentation. `pip install venturalitica`
