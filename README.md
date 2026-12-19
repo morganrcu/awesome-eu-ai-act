@@ -60,6 +60,10 @@ The [EU AI Act](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R
 - **[Regula](https://github.com/kuzivaai/getregula)** — Offline CLI that scans source code for EU AI Act risk indicators and maps findings to relevant provisions. 419 detection patterns across 8 language families, zero required runtime dependencies. Apache-2.0/EUPL 1.2.
 - **[SetAIComply](https://www.setaicomply.com)** — EU AI Act compliance workspace for European SMEs covering applicability, Annex III classification, Annex IV technical documentation and DPIAs in all 24 EU languages. Public 15-question risk-tier checker runs client-side with no signup.
 - **[EU AI Act Risk Checker](https://github.com/tomdxb0004/eu-ai-act-risk-checker)** — Client-side risk-tier triage that returns each obligation, who carries it and when it applies, citing the article behind every result. Updated for the Digital Omnibus (Regulation (EU) 2026/1744); MIT, no backend.
+- **[AI System Check](https://www.awaremind.ai/tools/ai-system-check/)** — Interactive checklist for whether a system qualifies as an AI system under the Article 3(1) definition, including the adaptiveness nuance. Runs client-side with no signup.
+- **[Risk Classifier](https://www.awaremind.ai/tools/risk-classifier/)** — Pick a common AI use case for an indicative risk tier (prohibited, high-risk, limited or minimal), covering the Article 6(3) exception and the Digital Omnibus dates. Free, no login.
+- **[High-Risk Readiness](https://www.awaremind.ai/tools/high-risk-readiness/)** — Scored self-assessment of readiness against high-risk obligations (Arts. 9-15, 17, 26 and 27), with a prioritised gap view. Free, client-side.
+- **[Transparency Checker](https://www.awaremind.ai/tools/transparency-disclosure-checker/)** — Role-aware tool that maps a use case to the Article 50 transparency duties it triggers, from chatbot notice to deep-fake disclosure. Free, no signup.
 
 ## AI Governance Platforms
 
@@ -234,6 +238,10 @@ The [EU AI Act](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R
 
 - **[EU AI Act Engineering Compliance Guide](https://systima.ai/blog/eu-ai-act-engineering-compliance-guide)** — Practical guide for engineering teams implementing EU AI Act compliance, covering risk classification, technical documentation, audit logging, and conformity assessment.
 - **[The EU AI Act Explained (Article by Article)](https://artificialintelligenceact.eu/the-act/)** — Annotated walkthrough by Future of Life Institute. Each article cross-referenced with recitals.
+
+### Games & Interactive
+
+- **[Compliance Cosmos](https://www.awaremind.ai/game/)** — Free browser arcade game that teaches the EU AI Act while you play: dodge Article 5 prohibited practices, jump high-risk barriers and collect conformity documents, then take a pop quiz. Keyboard and touch, no install.
 
 ### Key Papers
 
