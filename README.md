@@ -51,6 +51,7 @@ The [EU AI Act](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R
 ## Assessment & Classification
 
 *Tools to classify AI systems by risk level and assess compliance gaps.*
+- **Actum** — EU AI Act register for companies that deploy AI: classifies each system by risk tier, shows the duties that attach and when, and produces the documents, all in the browser with no account and no upload.
 
 - **[Modulos AI Risk Calculator](https://modulos.ai/tools/risk-calculator)** — Interactive risk-tier assessment that outputs an expected annual loss with a confidence range. Runs free with no login; public docs cover the EU AI Act, ISO 42001 and NIST AI RMF. First ISO 42001 product conformity certificate (CertX).
 - **[Trail-ML](https://trail-ml.com)** — EU AI Act compliance platform. Focus on risk classification and Annex IV technical documentation. EU AI Pact signatory. **(demo-only)**
